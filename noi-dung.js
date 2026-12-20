@@ -68,7 +68,7 @@ const CAM_NANG = [
     ['Ngày', '23 tháng Chạp, tức thứ Bảy 30/01/2027. Nhiều nhà cúng trước 12 giờ trưa.'],
     ['Đồ lễ thường có', 'Mũ ông Công ông Táo (hai mũ nam, một mũ nữ), cá chép (sống hoặc giấy), hương, hoa, quả, trầu cau, mâm cỗ mặn hoặc chay.'],
     ['Cá chép', 'Nhiều nhà thả cá chép sống sau lễ. Xin thả ở ao hồ sạch, bỏ túi ni lông vào thùng rác.'],
-    ['Đồ chay', 'Nếu cúng mâm chay, xem các mâm cỗ ở Bếp Chay Tâm An.'],
+    ['Đồ chay', 'Nếu cúng mâm chay, xem các mâm cỗ ở Bếp Chay Bình An.'],
   ] },
   { id: 'giao-thua', ten: 'Chuẩn bị cúng tất niên, giao thừa 2027', nhom: ['le', 'nhang', 'den'], doc: 3, than: [
     ['Tháng Chạp thiếu', 'Năm nay tháng Chạp chỉ có 29 ngày: tất niên chiều 29 tháng Chạp, giao thừa đêm thứ Sáu 05/02/2027, mùng Một Tết là thứ Bảy 06/02/2027.'],
