@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Quản trị · Gian Thờ Gia Tiên</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22><rect width=%2248%22 height=%2248%22 rx=%2211%22 fill=%22%23EE4D2D%22/><path d=%22M24 9c5 6 7 9.500 7 13.500a7 7 0 0 1-14 0C17 18.500 19 15 24 9Z%22 fill=%22%23fff%22/><path d=%22M9 29c5 0 8 1.500 15 1.500S34 29 39 29c-1.500 6-7 10-15 10S10.500 35 9 29Z%22 fill=%22%23FFC46B%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css?v=1">
+</head>
+<body>
+
+<div id="loginView" class="login-wrap">
+  <form id="loginForm" class="login-card" autocomplete="on">
+    <div class="login-brand">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5c6 7 8.5 11.5 8.5 16.5a8.5 8.5 0 0 1-17 0C15.5 16.5 18 12 24 5Z" fill="#EE4D2D"/><path d="M5 29c6 0 10 2 19 2s13-2 19-2c-2 8-9 13.5-19 13.5S7 37 5 29Z" fill="#FFA51F"/></svg>
+      <div>
+        <h1>Gian Thờ Gia Tiên</h1>
+        <p>Đăng nhập trang quản trị &amp; thống kê</p>
+      </div>
+    </div>
+    <div id="loginErr" class="login-err" hidden></div>
+    <div class="field">
+      <label for="loginUser">Tên đăng nhập</label>
+      <input id="loginUser" name="username" type="text" required autocomplete="username" placeholder="Nhập tên đăng nhập">
+    </div>
+    <div class="field">
+      <label for="loginPass">Mật khẩu</label>
+      <div class="pw-box">
+        <input id="loginPass" name="password" type="password" required autocomplete="current-password" placeholder="Nhập mật khẩu">
+        <button type="button" id="togglePw" class="pw-toggle">Hiện</button>
+      </div>
+    </div>
+    <button type="submit" class="btn btn-primary btn-block">Đăng nhập</button>
+    <p class="login-foot"><a href="index.html">← Quay lại trang bán hàng</a></p>
+  </form>
+</div>
+
+<div id="appView" class="shell" hidden>
+  <aside id="sidebar" class="sidebar">
+    <div class="sb-head">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5c6 7 8.5 11.5 8.5 16.5a8.5 8.5 0 0 1-17 0C15.5 16.5 18 12 24 5Z" fill="#EE4D2D"/><path d="M5 29c6 0 10 2 19 2s13-2 19-2c-2 8-9 13.5-19 13.5S7 37 5 29Z" fill="#FFA51F"/></svg>
+      <div><b>Gia Tiên Admin</b><small>Affiliate: 17304110502</small></div>
+    </div>
+    <nav class="sb-nav">
+      <button type="button" class="sb-btn on" data-nav="dashboard">📊 Tổng quan &amp; Thống kê</button>
+      <button type="button" class="sb-btn" data-nav="categories">🗂️ Danh mục hàng hóa</button>
+      <button type="button" class="sb-btn" data-nav="products">📦 Sản phẩm &amp; Link Shopee</button>
+      <button type="button" class="sb-btn" data-nav="settings">⚙️ Cấu hình &amp; Xuất file</button>
+    </nav>
+    <div class="sb-foot">
+      <a class="sb-btn" href="index.html" target="_blank" rel="noopener">🌐 Xem trang web</a>
+      <button type="button" id="logoutBtn" class="sb-btn">🚪 Đăng xuất</button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="topbar-l">
+        <button type="button" id="menuBtn" class="menu-btn" aria-label="Mở menu">☰</button>
+        <h2 id="pageTitle">Tổng quan &amp; Thống kê</h2>
+      </div>
+      <div class="topbar-r">
+        <span id="modeBadge" class="badge badge-warn">Chế độ tĩnh</span>
+        <span id="userPill" class="user-pill">👤 huytoan85</span>
+      </div>
+    </header>
+
+    <main id="tabContent" class="content"></main>
+  </div>
+</div>
+
+<div id="modalBackdrop" class="modal-backdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-hd">
+      <h3 id="modalTitle"></h3>
+      <button type="button" id="modalClose" class="modal-x" aria-label="Đóng">×</button>
+    </div>
+    <div id="modalBody" class="modal-bd"></div>
+    <div id="modalFoot" class="modal-ft"></div>
+  </div>
+</div>
+
+<script src="noi-dung.js?v=2"></script>
+<script src="du-lieu.js?v=2"></script>
+<script src="admin.js?v=1"></script>
+</body>
+</html>
